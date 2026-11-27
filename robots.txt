@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alexendersoloveyv-bot.github.io/darya-ryazanova/sitemap.xml
